@@ -1,0 +1,7 @@
+raw/
+hf/
+*.pt
+*.npy
+*.zip
+__pycache__/
+figs/

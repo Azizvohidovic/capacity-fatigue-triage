@@ -1,0 +1,22 @@
+fold 0 epoch 0 loss 0.3272 174s
+fold 0 epoch 1 loss 0.2365 185s
+fold 0 epoch 2 loss 0.1808 195s
+fold 0 epoch 3 loss 0.1427 173s
+fold 0 epoch 4 loss 0.1041 165s
+fold 0 epoch 5 loss 0.0812 177s
+fold 0 OOF AUC 0.988 AP 0.989 | TEST AUC 0.989 AP 0.990
+fold 1 epoch 0 loss 0.3238 201s
+fold 1 epoch 1 loss 0.2315 200s
+fold 1 epoch 2 loss 0.1878 169s
+fold 1 epoch 3 loss 0.1338 180s
+fold 1 epoch 4 loss 0.1061 175s
+fold 1 epoch 5 loss 0.0791 168s
+fold 1 OOF AUC 0.988 AP 0.990 | TEST AUC 0.990 AP 0.990
+fold 2 epoch 0 loss 0.3225 191s
+fold 2 epoch 1 loss 0.2358 168s
+fold 2 epoch 2 loss 0.1810 163s
+fold 2 epoch 3 loss 0.1283 160s
+fold 2 epoch 4 loss 0.1063 160s
+fold 2 epoch 5 loss 0.0852 162s
+fold 2 OOF AUC 0.989 AP 0.990 | TEST AUC 0.989 AP 0.990
+POOLED OOF AUC 0.988 AP 0.989 | ENSEMBLE TEST AUC 0.992 AP 0.992
